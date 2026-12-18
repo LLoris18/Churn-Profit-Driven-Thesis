@@ -1,7 +1,7 @@
 [project]
 name = "churn-profit-driven-thesis"
 version = "0.1.0"
-description = "Add your description here"
+description = "Profit-driven churn prediction: choosing retention models by expected profit instead of AUC (master's thesis)"
 readme = "README.md"
 authors = [
     { name = "LLoris18", email = "148892520+LLoris18@users.noreply.github.com" }
