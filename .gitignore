@@ -11,3 +11,6 @@ wheels/
 
 data/
 .env
+
+# Thesis drafts (kept private until submission)
+thesis/
